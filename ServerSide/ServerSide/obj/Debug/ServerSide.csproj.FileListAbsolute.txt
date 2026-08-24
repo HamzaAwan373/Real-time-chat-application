@@ -1,0 +1,28 @@
+F:\Sem 6\PDC\Project\ServerSide\ServerSide\bin\Debug\ServerSide.exe.config
+F:\Sem 6\PDC\Project\ServerSide\ServerSide\bin\Debug\ServerSide.exe
+F:\Sem 6\PDC\Project\ServerSide\ServerSide\bin\Debug\ServerSide.pdb
+F:\Sem 6\PDC\Project\ServerSide\ServerSide\bin\Debug\Newtonsoft.Json.dll
+F:\Sem 6\PDC\Project\ServerSide\ServerSide\bin\Debug\Newtonsoft.Json.xml
+F:\Sem 6\PDC\Project\ServerSide\ServerSide\obj\Debug\ServerSide.csproj.AssemblyReference.cache
+F:\Sem 6\PDC\Project\ServerSide\ServerSide\obj\Debug\ServerSide.Form1.resources
+F:\Sem 6\PDC\Project\ServerSide\ServerSide\obj\Debug\ServerSide.Properties.Resources.resources
+F:\Sem 6\PDC\Project\ServerSide\ServerSide\obj\Debug\ServerSide.csproj.GenerateResource.cache
+F:\Sem 6\PDC\Project\ServerSide\ServerSide\obj\Debug\ServerSide.csproj.CoreCompileInputs.cache
+F:\Sem 6\PDC\Project\ServerSide\ServerSide\obj\Debug\ServerSide.csproj.Up2Date
+F:\Sem 6\PDC\Project\ServerSide\ServerSide\obj\Debug\ServerSide.exe
+F:\Sem 6\PDC\Project\ServerSide\ServerSide\obj\Debug\ServerSide.pdb
+F:\Sem 6\PDC\Project\ServerSide\ServerSide\obj\Debug\ServerSide.exe.config
+F:\RealTimeChatApp\ServerSide\ServerSide\bin\Debug\ServerSide.exe.config
+F:\RealTimeChatApp\ServerSide\ServerSide\bin\Debug\ServerSide.exe
+F:\RealTimeChatApp\ServerSide\ServerSide\bin\Debug\ServerSide.pdb
+F:\RealTimeChatApp\ServerSide\ServerSide\bin\Debug\Newtonsoft.Json.dll
+F:\RealTimeChatApp\ServerSide\ServerSide\bin\Debug\Newtonsoft.Json.xml
+F:\RealTimeChatApp\ServerSide\ServerSide\obj\Debug\ServerSide.csproj.AssemblyReference.cache
+F:\RealTimeChatApp\ServerSide\ServerSide\obj\Debug\ServerSide.exe.config
+F:\RealTimeChatApp\ServerSide\ServerSide\obj\Debug\ServerSide.Form1.resources
+F:\RealTimeChatApp\ServerSide\ServerSide\obj\Debug\ServerSide.Properties.Resources.resources
+F:\RealTimeChatApp\ServerSide\ServerSide\obj\Debug\ServerSide.csproj.GenerateResource.cache
+F:\RealTimeChatApp\ServerSide\ServerSide\obj\Debug\ServerSide.csproj.CoreCompileInputs.cache
+F:\RealTimeChatApp\ServerSide\ServerSide\obj\Debug\ServerSide.csproj.Up2Date
+F:\RealTimeChatApp\ServerSide\ServerSide\obj\Debug\ServerSide.exe
+F:\RealTimeChatApp\ServerSide\ServerSide\obj\Debug\ServerSide.pdb

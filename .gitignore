@@ -1,0 +1,28 @@
+# Visual Studio temporary files
+.vs/
+*.vsidx
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Build outputs
+/bin/
+/obj/
+/[Dd]ebug/
+/[Rr]elease/
+
+# NuGet
+/packages/
+*.nupkg
+
+# Database
+*.mdf
+*.ldf
+*.sdf
+*.db
+
+# User-specific
+*.rsuser
+*.suo
+*.user
