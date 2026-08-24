@@ -295,3 +295,19 @@ RETURN
 )
 
 
+## 📸 Screenshots
+
+### Login Window
+![Login](Screenshots/login.png)
+
+### Dashboard - Contact List
+![Dashboard](Screenshots/dashboard.png)
+
+### Chat Window
+![Chat](Screenshots/chat.png)
+
+### Add Contact
+![Add Contact](Screenshots/add_contact.png)
+
+### Sign Up
+![Sign Up](Screenshots/signup.png)
